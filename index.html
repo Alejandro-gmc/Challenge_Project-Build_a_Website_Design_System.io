@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Design System — Minimal / Light</title>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  
+  <header class="hero">
+    <div class="container">
+      <h1>Minimal Design System</h1>
+      <p class="lead">A light, refined set of colors, fonts and text styles to reuse across projects.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="colors" class="section card">
+      <h2>Colors</h2>
+      <p class="muted">A concise palette with suggested usage.</p>
+
+      <div class="palette">
+        <div class="swatch">
+          <div class="color" style="background:#0B5FFF"></div>
+          <div class="meta">
+            <div class="name">Primary Blue</div>
+            <div class="code">#0B5FFF</div>
+            <div class="usage">Primary actions, links, highlights</div>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="color" style="background:#0B7486"></div>
+          <div class="meta">
+            <div class="name">Teal</div>
+            <div class="code">#0B7486</div>
+            <div class="usage">Secondary actions, accents</div>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="color" style="background:#F6F7FB"></div>
+          <div class="meta">
+            <div class="name">Soft Surface</div>
+            <div class="code">#F6F7FB</div>
+            <div class="usage">Card backgrounds, surfaces</div>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="color" style="background:#111827"></div>
+          <div class="meta">
+            <div class="name">Ink</div>
+            <div class="code">#111827</div>
+            <div class="usage">Main text, headings</div>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="color" style="background:#9CA3AF"></div>
+          <div class="meta">
+            <div class="name">Muted Gray</div>
+            <div class="code">#9CA3AF</div>
+            <div class="usage">Secondary text, borders</div>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="color" style="background:#FFD166"></div>
+          <div class="meta">
+            <div class="name">Warm Accent</div>
+            <div class="code">#FFD166</div>
+            <div class="usage">CTAs, badges, small accents</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fonts" class="section card">
+      <h2>Fonts</h2>
+      <p class="muted">Poppins for headings — Open Sans for body text. Imported from Google Fonts.</p>
+
+      <div class="fonts-grid">
+        <div class="font-sample">
+          <h3>Poppins (Headings)</h3>
+          <p class="spec">Family: Poppins • Weights: 300 / 400 / 600 / 700</p>
+          <p class="sample poppins light">Poppins 300 — The quick brown fox jumps over the lazy dog.</p>
+          <p class="sample poppins regular">Poppins 400 — The quick brown fox jumps over the lazy dog.</p>
+          <p class="sample poppins semibold">Poppins 600 — The quick brown fox jumps over the lazy dog.</p>
+          <p class="sample poppins bold">Poppins 700 — The quick brown fox jumps over the lazy dog.</p>
+        </div>
+
+        <div class="font-sample">
+          <h3>Open Sans (Body)</h3>
+          <p class="spec">Family: Open Sans • Weights: 300 / 400 / 600 / 700</p>
+          <p class="sample body light">Open Sans 300 — Aa Bb Cc Dd Ee Ff Gg. 0123456789</p>
+          <p class="sample body regular">Open Sans 400 — Body text example. Use for paragraphs and UI copy.</p>
+          <p class="sample body semibold">Open Sans 600 — Strong body text / labels.</p>
+          <p class="sample body bold">Open Sans 700 — Emphasized body text.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="text-styles" class="section card">
+      <h2>Text Styles</h2>
+      <p class="muted">Reusable styles for headings, subheadings and body text.</p>
+
+      <div class="tokens">
+        <div class="token">
+          <div class="preview"><h1>Heading 1 — 48px / Poppins 700</h1></div>
+          <div class="rules"><code>font-family: 'Poppins', sans-serif; font-weight:700; font-size:48px; line-height:1.1;</code></div>
+        </div>
+
+        <div class="token">
+          <div class="preview"><h2>Heading 2 — 32px / Poppins 600</h2></div>
+          <div class="rules"><code>font-family: 'Poppins', sans-serif; font-weight:600; font-size:32px; line-height:1.2;</code></div>
+        </div>
+
+        <div class="token">
+          <div class="preview"><h3>Heading 3 — 20px / Poppins 600</h3></div>
+          <div class="rules"><code>font-family: 'Poppins', sans-serif; font-weight:600; font-size:20px; line-height:1.3;</code></div>
+        </div>
+
+        <div class="token">
+          <div class="preview"><p class="lead">Lead paragraph — 18px / Open Sans 400</p></div>
+          <div class="rules"><code>font-family: 'Open Sans', sans-serif; font-weight:400; font-size:18px; line-height:1.6;</code></div>
+        </div>
+
+        <div class="token">
+          <div class="preview"><p>Body paragraph — 16px / Open Sans 400</p></div>
+          <div class="rules"><code>font-family: 'Open Sans', sans-serif; font-weight:400; font-size:16px; line-height:1.6;</code></div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer class="footer card">
+      <p class="muted">2025</p>
+    </footer>
+  </main>
+
+</body>
+</html>
